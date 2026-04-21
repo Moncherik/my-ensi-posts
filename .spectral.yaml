@@ -1,0 +1,3 @@
+rules:
+  oas3-schema: true
+  operation-success-response: true

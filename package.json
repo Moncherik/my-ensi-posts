@@ -3,6 +3,7 @@
     "private": true,
     "type": "module",
     "scripts": {
+        "spectral": "spectral lint docs/openapi/index.yaml",
         "build": "vite build",
         "dev": "vite"
     },
@@ -12,5 +13,8 @@
         "laravel-vite-plugin": "^3.0.0",
         "tailwindcss": "^4.0.0",
         "vite": "^8.0.0"
+    },
+    "dependencies": {
+        "@stoplight/spectral-cli": "^6.15.1"
     }
 }
